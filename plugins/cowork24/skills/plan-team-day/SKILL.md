@@ -1,6 +1,6 @@
 ---
 name: plan-team-day
-description: Plan a team day, workshop, offsite or client meeting in a space from cowork24.ch and compare options by exact total cost. Use when the user needs a meeting room or workspace for a group, mentions an offsite, workshop, team day, board meeting or client meeting in Switzerland, or wants venue options for a given date and headcount.
+description: Plan a team day, workshop, offsite or client meeting in a space from cowork24 and compare options by exact total cost. Use when the user needs a meeting room or workspace for a group, mentions an offsite, workshop, team day, board meeting or client meeting in Switzerland, or wants venue options for a given date and headcount.
 ---
 
 # Plan a team day on cowork24

@@ -1,9 +1,11 @@
+<img src="plugins/cowork24/.claude-plugin/icon.png" alt="cowork24" width="96" height="96">
+
 # cowork24 for Claude
 
 Find, compare and book workspaces on [cowork24.ch](https://www.cowork24.ch) from Claude:
 coworking desks, private offices and meeting rooms in Swiss cities, plus airport lounges in
-Switzerland and at international airports. Prices and availability are live. Payment always
-happens on cowork24.ch, never in the chat.
+Switzerland and abroad. Prices and open times are live. Payment always happens on cowork24.ch,
+never in the chat.
 
 ## Install
 
@@ -17,23 +19,22 @@ claude plugin marketplace add matthias-wortmann/cowork24-claude-plugin
 claude plugin install cowork24@cowork24
 ```
 
-In Claude Cowork or claude.ai, add the plugin from the directory, or upload the `.plugin` file
-from the latest release.
+In claude.ai and Claude Cowork, add cowork24 from the plugin directory once it is listed there.
 
 ## What it does
 
 | Skill | Use it for |
 | --- | --- |
-| `find-workspace` | "Find me a coworking space in Zürich under CHF 40 a day" |
+| `find-workspace` | "Find me a coworking day pass in Zürich under CHF 40" |
 | `book-space` | "Is this meeting room free next Wednesday 9 to 12, and what does it cost?" |
-| `plan-team-day` | "Workshop for 8 people in Bern on 3 December, compare three rooms" |
+| `plan-team-day` | "Workshop for 8 people in Zürich next Thursday, compare three rooms" |
 | `manage-bookings` | "What have I booked on cowork24?" and cancelling an open request |
 
 ## Connectors
 
 | Connector | Endpoint | Sign-in | Tools |
 | --- | --- | --- | --- |
-| `cowork24` | `https://mcp.cowork24.ch/mcp/app` | none | `search_spaces`, `get_space_details`, `check_availability`, `get_price_quote`, `prepare_booking` |
+| `cowork24` | `https://mcp.cowork24.ch/mcp/claude` | none | `search_spaces`, `get_space_details`, `check_availability`, `get_price_quote`, `prepare_booking` |
 | `cowork24-account` | `https://mcp.cowork24.ch/mcp` | cowork24 account (OAuth) | the five above plus `list_my_bookings`, `cancel_booking` |
 
 Searching, pricing and preparing a booking need no account. `cowork24-account` is optional
@@ -52,7 +53,11 @@ and only needed to see or cancel your own bookings.
 
 ## Support
 
-support@cowork24.ch
+support@cowork24.ch · [cowork24.ch/p/about](https://www.cowork24.ch/p/about)
+
+## Changelog
+
+See [CHANGELOG.md](CHANGELOG.md).
 
 ## License
 

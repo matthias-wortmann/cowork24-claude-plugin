@@ -2,7 +2,7 @@
   "mcpServers": {
     "cowork24": {
       "type": "http",
-      "url": "https://mcp.cowork24.ch/mcp/app"
+      "url": "https://mcp.cowork24.ch/mcp/claude"
     },
     "cowork24-account": {
       "type": "http",

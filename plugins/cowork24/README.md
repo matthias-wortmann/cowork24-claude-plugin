@@ -1,59 +1,52 @@
-# cowork24 for Claude
+# cowork24
 
-Find, compare and book workspaces on [cowork24.ch](https://www.cowork24.ch) from Claude:
-coworking desks, private offices and meeting rooms in Swiss cities, plus airport lounges in
-Switzerland and at international airports. Prices and availability are live. Payment always
-happens on cowork24.ch, never in the chat.
+Find, compare and book workspaces in Switzerland without leaving Claude. cowork24 is a Swiss
+marketplace for coworking desks, private offices and meeting rooms in Zürich, Bern, Basel,
+Geneva and other Swiss cities, plus airport lounges in Switzerland and abroad. Prices and open
+times are live. Every booking is finished and paid on the cowork24 website, never in the chat.
 
-## Install
+## Try asking
 
-In Claude Code:
+- "Find me a coworking day pass in Zürich under CHF 40."
+- "Is this meeting room free next Wednesday from 9 to 12, and what does it cost in total?"
+- "Plan a workshop for 8 people in Zürich next Thursday and compare three rooms."
+- "Which airport lounges can I book at London Heathrow?"
+- "What have I booked on cowork24?"
 
-```bash
-claude plugin marketplace add matthias-wortmann/cowork24-claude-plugin
-```
+## Skills
 
-```bash
-claude plugin install cowork24@cowork24
-```
-
-In Claude Cowork or claude.ai, add the plugin from the directory, or upload the `.plugin` file
-from the latest release.
-
-## What it does
-
-| Skill | Use it for |
+| Skill | What it does |
 | --- | --- |
-| `find-workspace` | "Find me a coworking space in Zürich under CHF 40 a day" |
-| `book-space` | "Is this meeting room free next Wednesday 9 to 12, and what does it cost?" |
-| `plan-team-day` | "Workshop for 8 people in Bern on 3 December, compare three rooms" |
-| `manage-bookings` | "What have I booked on cowork24?" and cancelling an open request |
+| `find-workspace` | Searches by place, type of space, date and budget, and returns a shortlist with live CHF prices and the booking mode of each space. |
+| `book-space` | Checks open times, gets the exact total from cowork24's own pricing, shows a booking summary and, after your yes, hands you a checkout link. |
+| `plan-team-day` | Finds meeting rooms for a group, checks each one for your time window and compares them by exact total cost, with one recommendation. |
+| `manage-bookings` | Lists your own bookings and cancels a request the host has not accepted yet, each time only after you confirm. |
 
-## Connectors
+## What you see
 
-| Connector | Endpoint | Sign-in | Tools |
-| --- | --- | --- | --- |
-| `cowork24` | `https://mcp.cowork24.ch/mcp/app` | none | `search_spaces`, `get_space_details`, `check_availability`, `get_price_quote`, `prepare_booking` |
-| `cowork24-account` | `https://mcp.cowork24.ch/mcp` | cowork24 account (OAuth) | the five above plus `list_my_bookings`, `cancel_booking` |
+Results appear right in the conversation: a map with price pins above photo cards, a detail
+card with the photo gallery and amenities of each space, and a booking summary with the price
+breakdown. The views follow your language (English, German or French).
 
-Searching, pricing and preparing a booking need no account. `cowork24-account` is optional
-and only needed to see or cancel your own bookings.
+## Two connectors
 
-## Data and payment
+- **cowork24** works without an account. It covers search, space details, open times, exact
+  prices and booking preparation.
+- **cowork24-account** is optional. You sign in once with your cowork24 account so Claude can
+  list your bookings and cancel an open request.
 
-- The `cowork24` connector is anonymous. It receives search parameters (place, dates, seats,
-  budget, listing) and returns public listing content.
-- `prepare_booking` creates no reservation and takes no payment. After you confirm, it
-  returns a link to the checkout on cowork24.ch, where you sign in and pay.
-- `cowork24-account` acts as you on cowork24.ch after you sign in. It can list your bookings
-  and cancel a request that the host has not accepted yet, each time only after you confirm.
-- Privacy policy: https://www.cowork24.ch/privacy-policy
-- Terms: https://www.cowork24.ch/terms-of-service
+## Payment and your data
 
-## Support
+- Nothing is paid or reserved in Claude. Preparing a booking creates no reservation; after you
+  confirm, Claude gives you a link to the checkout on the cowork24 website, where you sign in
+  and pay.
+- Instant-book spaces are confirmed when you pay. Request-to-book spaces need the host to accept
+  first, and Claude tells you which applies.
+- The anonymous connector receives only what a search needs (place, dates, seats, budget, the
+  space you picked) and returns public listing content.
+- The privacy policy, terms and support page are linked on this listing.
 
-support@cowork24.ch
+## About
 
-## License
-
-MIT. cowork24 is a service of Pinnacle Interactive GmbH.
+cowork24 is a service of Pinnacle Interactive GmbH, Switzerland. The plugin is open source under
+the MIT license.

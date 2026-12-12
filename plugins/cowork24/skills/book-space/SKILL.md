@@ -1,17 +1,17 @@
 ---
 name: book-space
-description: Check availability, get an exact price and prepare a booking for a space on cowork24.ch. Use when the user wants to book or reserve a desk, office, meeting room or lounge on cowork24, asks whether a space is free at a given time, asks what a booking will cost in total, or wants a checkout link.
+description: Check availability, get an exact price and prepare a booking for a space on cowork24. Use when the user wants to book or reserve a desk, office, meeting room or lounge on cowork24, asks whether a space is free at a given time, asks what a booking will cost in total, or wants a checkout link.
 ---
 
 # Book a space on cowork24
 
-A booking is completed and paid for on cowork24.ch. This skill gets the user to the checkout
+A booking is completed and paid for on the cowork24 website. This skill gets the user to the checkout
 page with the right space, time and price. It never takes payment and never creates a
 reservation on its own.
 
 ## Steps
 
-1. **Identify the space.** A listing id, a cowork24.ch URL or the exact title all work as
+1. **Identify the space.** A listing id, a link to the listing on cowork24 or the exact title all work as
    `listingId`. If the user has not chosen a space yet, use the `find-workspace` skill first.
 
 2. **Fix the time window.** You need a start and an end.
@@ -38,7 +38,7 @@ reservation on its own.
 6. **Wait for an explicit yes.** Only when the user has confirmed this exact space, time and
    price, call `prepare_booking` again with `confirm: true` and hand over the checkout link.
 
-7. **Explain what happens next.** The user opens the link, signs in on cowork24.ch and
+7. **Explain what happens next.** The user opens the link, signs in on the cowork24 website and
    completes the booking there.
    - Instant book: the payment confirms the booking.
    - Request to book: the host accepts or declines first.
@@ -46,7 +46,7 @@ reservation on its own.
 ## Rules
 
 - Never ask for card details and never claim that a booking or payment has been made. Until
-  the user finishes checkout on cowork24.ch, nothing is reserved.
+  the user finishes checkout on the cowork24 website, nothing is reserved.
 - Never set `confirm: true` on an assumption. A changed date, seat count or space needs a
   new summary and a new yes.
 - If the tool rejects a window because the start is too soon, the host needs lead time.

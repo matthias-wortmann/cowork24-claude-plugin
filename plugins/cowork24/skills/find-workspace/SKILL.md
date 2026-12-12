@@ -1,11 +1,11 @@
 ---
 name: find-workspace
-description: Find and compare workspaces on cowork24.ch, with live prices. Use when the user wants a coworking space, day pass, desk, private office, meeting room or airport lounge, asks where to work in a Swiss city such as Zürich, Bern, Basel or Geneva, asks what a space on cowork24 costs or includes, or pastes a cowork24.ch link.
+description: Find and compare workspaces on cowork24, with live prices. Use when the user wants a coworking space, day pass, desk, private office, meeting room or airport lounge, asks where to work in a Swiss city such as Zürich, Bern, Basel or Geneva, asks what a space on cowork24 costs or includes, or pastes a link to a cowork24 listing.
 ---
 
 # Find a workspace on cowork24
 
-cowork24.ch is a Swiss marketplace for coworking desks, private offices and meeting rooms in
+cowork24 is a Swiss marketplace for coworking desks, private offices and meeting rooms in
 Swiss cities, plus airport lounges in Switzerland and at international airports. Everything
 about inventory, prices and availability comes from the `cowork24` connector. Never answer
 from memory.
@@ -27,13 +27,13 @@ from memory.
    - Pass times the way the user said them, without a timezone. They are read as local time
      at the space.
 
-3. **Present a shortlist of three to five.** For each: name as a link to its cowork24.ch
-   page, area, price with its unit exactly as returned, and whether it is instant book or
+3. **Present a shortlist of three to five.** For each: name as a link to its page on
+   cowork24, area, price with its unit exactly as returned, and whether it is instant book or
    request to book. Say how many were found in total. If the result renders as a map with
    cards, do not repeat every card in text; add only what helps the user choose.
 
-4. **Go deeper on request.** `get_space_details` accepts a listing id, a cowork24.ch URL or
-   the exact title. Report the amenities the host lists, the price, the booking mode and the
+4. **Go deeper on request.** `get_space_details` accepts a listing id, a link to the listing
+   or the exact title. Report the amenities the host lists, the price, the booking mode and the
    cancellation terms.
 
 5. **Offer the next step.** Checking a date, an exact price for a time window, or preparing

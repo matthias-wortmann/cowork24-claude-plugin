@@ -5,13 +5,13 @@
     "email": "support@cowork24.ch",
     "url": "https://www.cowork24.ch"
   },
-  "description": "The official cowork24.ch plugin: find, compare and book workspaces in Switzerland.",
+  "description": "The official cowork24 plugin: find, compare and book workspaces in Switzerland.",
   "plugins": [
     {
       "name": "cowork24",
       "source": "./plugins/cowork24",
-      "description": "Find, compare and book coworking desks, offices, meeting rooms and airport lounges on cowork24.ch, with live prices and availability. Payment always happens on cowork24.ch.",
-      "version": "1.0.0",
+      "description": "Find, compare and book coworking desks, offices and meeting rooms in Swiss cities, plus airport lounges in Switzerland and abroad. Live prices and open times; you book and pay on the cowork24 website, never in the chat.",
+      "version": "1.1.0",
       "category": "productivity",
       "tags": [
         "coworking",
